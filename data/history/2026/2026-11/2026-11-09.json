@@ -3,14 +3,10 @@
   "source": "SISKAPERBAPO Jatim",
   "type": "produsen",
   "Bawang Merah": {
-    "Pasar Dlinggu Kabupaten Probolinggo": 24000,
-    "Pasar Sukomoro Kabupaten Nganjuk": 17500
+    "Pasar Dlinggu Kabupaten Probolinggo": 25000,
+    "Pasar Sukomoro Kabupaten Nganjuk": 19000
   },
   "imputed": {
-    "Bawang Merah": {
-      "Pasar Dlinggu Kabupaten Probolinggo": true,
-      "Pasar Sukomoro Kabupaten Nganjuk": true
-    },
     "Beras": {
       "UD Hasil Tani Kabupaten Probolinggo": true,
       "PS Bendul Mrisi Kota Surabaya": true
@@ -33,8 +29,7 @@
     },
     "Daging Sapi": {
       "RPH Pegirikan  Kota Surabaya": true,
-      "UD RPH Kota Malang": true,
-      "RPH Krian Kabupaten Sidoarjo": true
+      "UD RPH Kota Malang": true
     },
     "Kentang": {
       "Distributor Kabupaten Malang": true,
@@ -47,11 +42,11 @@
   },
   "Cabe Rawit": {
     "Pasar Tanjung Kabupaten Jember": 34000,
-    "Pasar Tulung Rejo Kabupaten Kediri": 48000
+    "Pasar Tulung Rejo Kabupaten Kediri": 58000
   },
   "Cabe Besar": {
-    "Pasar Pare Kabupaten Kediri": 29000,
-    "Kec. Gending Kabupaten Probolinggo": 17000
+    "Pasar Pare Kabupaten Kediri": 28000,
+    "Kec. Gending Kabupaten Probolinggo": 19000
   },
   "Telur": {
     "UD. Telur Intan Kabupaten Blitar": 19200,
