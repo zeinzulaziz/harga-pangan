@@ -8,23 +8,16 @@
   },
   "imputed": {
     "Beras": {
-      "UD Hasil Tani Kabupaten Probolinggo": true,
       "PS Bendul Mrisi Kota Surabaya": true
     },
     "Cabe Rawit": {
-      "Pasar Tanjung Kabupaten Jember": true,
-      "Pasar Tulung Rejo Kabupaten Kediri": true
-    },
-    "Cabe Besar": {
-      "Pasar Pare Kabupaten Kediri": true,
-      "Kec. Gending Kabupaten Probolinggo": true
+      "Pasar Tanjung Kabupaten Jember": true
     },
     "Telur": {
       "UD. Telur Intan Kabupaten Blitar": true,
       "Peternak Kec. Srengat Kabupaten Kediri": true
     },
     "Ayam Potong": {
-      "Peternak Desa Kambingan Kabupaten Blitar": true,
       "Pasar Gringging Kabupaten Kediri": true
     },
     "Daging Sapi": {
@@ -42,18 +35,18 @@
   },
   "Cabe Rawit": {
     "Pasar Tanjung Kabupaten Jember": 34000,
-    "Pasar Tulung Rejo Kabupaten Kediri": 58000
+    "Pasar Tulung Rejo Kabupaten Kediri": 55000
   },
   "Cabe Besar": {
     "Pasar Pare Kabupaten Kediri": 28000,
-    "Kec. Gending Kabupaten Probolinggo": 19000
+    "Kec. Gending Kabupaten Probolinggo": 18000
   },
   "Telur": {
     "UD. Telur Intan Kabupaten Blitar": 19200,
     "Peternak Kec. Srengat Kabupaten Kediri": 22500
   },
   "Ayam Potong": {
-    "Peternak Desa Kambingan Kabupaten Blitar": 19000,
+    "Peternak Desa Kambingan Kabupaten Blitar": 22000,
     "Pasar Gringging Kabupaten Kediri": 19500
   },
   "Daging Sapi": {
