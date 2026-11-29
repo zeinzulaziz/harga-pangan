@@ -4,15 +4,10 @@
   "type": "produsen",
   "Bawang Merah": {
     "Pasar Dlinggu Kabupaten Probolinggo": 24000,
-    "Pasar Sukomoro Kabupaten Nganjuk": 21000
+    "Pasar Sukomoro Kabupaten Nganjuk": 21500
   },
   "imputed": {
-    "Bawang Merah": {
-      "Pasar Dlinggu Kabupaten Probolinggo": true,
-      "Pasar Sukomoro Kabupaten Nganjuk": true
-    },
     "Beras": {
-      "UD Hasil Tani Kabupaten Probolinggo": true,
       "PS Bendul Mrisi Kota Surabaya": true
     },
     "Cabe Rawit": {

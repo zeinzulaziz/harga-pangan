@@ -8,7 +8,6 @@
   },
   "imputed": {
     "Beras": {
-      "UD Hasil Tani Kabupaten Probolinggo": true,
       "PS Bendul Mrisi Kota Surabaya": true
     },
     "Cabe Rawit": {
@@ -31,7 +30,7 @@
     }
   },
   "Beras": {
-    "UD Hasil Tani Kabupaten Probolinggo": 14300,
+    "UD Hasil Tani Kabupaten Probolinggo": 14200,
     "PS Bendul Mrisi Kota Surabaya": 13400
   },
   "Cabe Rawit": {

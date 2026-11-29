@@ -7,21 +7,12 @@
     "Pasar Sukomoro Kabupaten Nganjuk": 21000
   },
   "imputed": {
-    "Bawang Merah": {
-      "Pasar Dlinggu Kabupaten Probolinggo": true,
-      "Pasar Sukomoro Kabupaten Nganjuk": true
-    },
     "Beras": {
       "UD Hasil Tani Kabupaten Probolinggo": true,
       "PS Bendul Mrisi Kota Surabaya": true
     },
     "Cabe Rawit": {
-      "Pasar Tanjung Kabupaten Jember": true,
-      "Pasar Tulung Rejo Kabupaten Kediri": true
-    },
-    "Cabe Besar": {
-      "Pasar Pare Kabupaten Kediri": true,
-      "Kec. Gending Kabupaten Probolinggo": true
+      "Pasar Tanjung Kabupaten Jember": true
     },
     "Telur": {
       "UD. Telur Intan Kabupaten Blitar": true,
@@ -33,8 +24,7 @@
     },
     "Daging Sapi": {
       "RPH Pegirikan  Kota Surabaya": true,
-      "UD RPH Kota Malang": true,
-      "RPH Krian Kabupaten Sidoarjo": true
+      "UD RPH Kota Malang": true
     },
     "Kentang": {
       "Distributor Kabupaten Malang": true,
@@ -47,11 +37,11 @@
   },
   "Cabe Rawit": {
     "Pasar Tanjung Kabupaten Jember": 34000,
-    "Pasar Tulung Rejo Kabupaten Kediri": 55000
+    "Pasar Tulung Rejo Kabupaten Kediri": 51000
   },
   "Cabe Besar": {
-    "Pasar Pare Kabupaten Kediri": 24000,
-    "Kec. Gending Kabupaten Probolinggo": 18000
+    "Pasar Pare Kabupaten Kediri": 23000,
+    "Kec. Gending Kabupaten Probolinggo": 17000
   },
   "Telur": {
     "UD. Telur Intan Kabupaten Blitar": 19200,
