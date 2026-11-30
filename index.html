@@ -919,6 +919,19 @@
       .chart-actions .btn { width: 40px; min-height: 40px; padding: 0; }
       .chart-actions .btn-label { display: none; }
       .data-quality { white-space: normal; }
+      /* Kartu ringkasan dipadatkan jadi dua kolom. Sebelumnya satu kolom per
+         kartu saat 356px, jadi dua pasar saja sudah mengambil 313px sebelum
+         grafik. Ukuran di bawah menjaga nama pasar, harga, dan perubahan tetap
+         terbaca tanpa mendorong panel grafik jauh ke bawah. */
+      .stat-cards { grid-template-columns: repeat(auto-fit, minmax(156px, 1fr)); }
+      .stat-card { padding: 11px 12px; }
+      .stat-card-head { gap: 6px; font-size: 11.5px; }
+      .tag-est { padding: 1px 5px; font-size: 9.5px; }
+      .stat-card-price { margin-top: 3px; font-size: 21px; }
+      .stat-card-price .unit { font-size: 10.5px; }
+      .stat-changes { gap: 2px; margin-top: 7px; padding-top: 6px; }
+      .change-row { gap: 8px; font-size: 11px; }
+      .stat-note { margin-top: 7px; padding-top: 6px; font-size: 10.5px; line-height: 1.45; }
     }
 
     @media (max-width: 420px) {
@@ -928,7 +941,7 @@
       .period-btn { padding: 0 8px; font-size: 12px; }
       .month-btn { min-width: 38px; }
       .chart-box { height: 300px; }
-      .stat-card-price { font-size: 27px; }
+      .stat-card-price { font-size: 19px; }
     }
   </style>
 </head>
@@ -1231,6 +1244,31 @@ function setChartState(message, isError = false, withReload = false) {
 
 // Pada mobile, filter dimulai ringkas (tertutup) dengan ringkasan aktif di header.
 if (window.innerWidth < 768) document.getElementById('filterDisclosure').open = false;
+
+// Di layar sempit panel filter diletakkan di bawah ringkasan harga, jadi hasil
+// filter (kartu harga) tampil lebih dulu. Node DOM ikut dipindah, bukan hanya
+// diurutkan lewat CSS, supaya urutan Tab dan pembaca layar sama dengan tampilan.
+const workspaceEl = document.querySelector('.workspace');
+const workspaceMainEl = document.querySelector('.workspace-main');
+const filterSidebarEl = document.querySelector('.filter-sidebar');
+const summarySectionEl = document.querySelector('.section-summary');
+const stackedLayout = window.matchMedia('(max-width: 767px)');
+
+function placeFilterPanel() {
+  if (stackedLayout.matches) {
+    if (filterSidebarEl.previousElementSibling !== summarySectionEl) {
+      summarySectionEl.insertAdjacentElement('afterend', filterSidebarEl);
+    }
+  } else if (filterSidebarEl.parentElement !== workspaceEl) {
+    workspaceEl.insertBefore(filterSidebarEl, workspaceMainEl);
+  }
+}
+
+placeFilterPanel();
+stackedLayout.addEventListener('change', () => {
+  placeFilterPanel();
+  document.getElementById('filterDisclosure').open = !stackedLayout.matches;
+});
 
 function getFilteredDates(allDates) {
   let dates;
