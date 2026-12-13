@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T20:10:38.052Z",
+  "generatedAt": "2026-12-13T20:00:40.425Z",
   "summary": {
     "Bawang Merah": {
       "bestMonth": 5,
@@ -8,9 +8,9 @@
       "momentumDownMonth": 7,
       "confidence": 90.9,
       "patternConsistency": 50,
-      "dataDays": 3777,
-      "observedDays": 3738,
-      "imputedDays": 56,
+      "dataDays": 3784,
+      "observedDays": 3742,
+      "imputedDays": 59,
       "terendah": {
         "bulan": 8,
         "harga": 14234
@@ -27,9 +27,9 @@
       "momentumDownMonth": 8,
       "confidence": 90.9,
       "patternConsistency": 50,
-      "dataDays": 3777,
-      "observedDays": 3659,
-      "imputedDays": 473,
+      "dataDays": 3784,
+      "observedDays": 3664,
+      "imputedDays": 480,
       "terendah": {
         "bulan": 8,
         "harga": 9548
@@ -46,9 +46,9 @@
       "momentumDownMonth": 4,
       "confidence": 90.9,
       "patternConsistency": 60,
-      "dataDays": 3777,
-      "observedDays": 3740,
-      "imputedDays": 378,
+      "dataDays": 3784,
+      "observedDays": 3745,
+      "imputedDays": 385,
       "terendah": {
         "bulan": 9,
         "harga": 19758
@@ -65,9 +65,9 @@
       "momentumDownMonth": 9,
       "confidence": 90.9,
       "patternConsistency": 50,
-      "dataDays": 3777,
-      "observedDays": 3742,
-      "imputedDays": 52,
+      "dataDays": 3784,
+      "observedDays": 3747,
+      "imputedDays": 54,
       "terendah": {
         "bulan": 9,
         "harga": 15567
@@ -82,18 +82,18 @@
       "worstMonth": 9,
       "momentumUpMonth": 12,
       "momentumDownMonth": 1,
-      "confidence": 90.9,
-      "patternConsistency": 90,
-      "dataDays": 3777,
-      "observedDays": 3693,
-      "imputedDays": 415,
+      "confidence": 100,
+      "patternConsistency": 90.9,
+      "dataDays": 3784,
+      "observedDays": 3714,
+      "imputedDays": 421,
       "terendah": {
         "bulan": 9,
         "harga": 16647
       },
       "tertinggi": {
         "bulan": 12,
-        "harga": 21760
+        "harga": 22242
       }
     },
     "Ayam Potong": {
@@ -103,9 +103,9 @@
       "momentumDownMonth": 2,
       "confidence": 90.9,
       "patternConsistency": 70,
-      "dataDays": 3777,
-      "observedDays": 3725,
-      "imputedDays": 384,
+      "dataDays": 3784,
+      "observedDays": 3729,
+      "imputedDays": 391,
       "terendah": {
         "bulan": 9,
         "harga": 18160
@@ -122,9 +122,9 @@
       "momentumDownMonth": 7,
       "confidence": 90.9,
       "patternConsistency": 50,
-      "dataDays": 3777,
-      "observedDays": 3654,
-      "imputedDays": 467,
+      "dataDays": 3784,
+      "observedDays": 3659,
+      "imputedDays": 474,
       "terendah": {
         "bulan": 2,
         "harga": 87648
@@ -141,9 +141,9 @@
       "momentumDownMonth": 3,
       "confidence": 87.5,
       "patternConsistency": 42.9,
-      "dataDays": 3777,
+      "dataDays": 3784,
       "observedDays": 2301,
-      "imputedDays": 1484,
+      "imputedDays": 1491,
       "terendah": {
         "bulan": 4,
         "harga": 7805
@@ -160,9 +160,9 @@
         "Pasar Dlinggu Kabupaten Probolinggo",
         "Pasar Sukomoro Kabupaten Nganjuk"
       ],
-      "dataDays": 3777,
-      "observedDays": 3738,
-      "imputedDays": 56,
+      "dataDays": 3784,
+      "observedDays": 3742,
+      "imputedDays": 59,
       "averageByMonth": {
         "1": 18473,
         "2": 18706,
@@ -175,7 +175,7 @@
         "9": 15315,
         "10": 17193,
         "11": 19892,
-        "12": 20926
+        "12": 20912
       },
       "medianByMonth": {
         "1": 18085,
@@ -217,7 +217,7 @@
         "9": 15315,
         "10": 17193,
         "11": 19892,
-        "12": 20926
+        "12": 20912
       },
       "perubahan": {
         "1": -15.9,
@@ -398,7 +398,7 @@
       "recent": {
         "from": "2026-01",
         "to": "2026-12",
-        "change": -3.8
+        "change": -4.5
       },
       "yoy": {
         "1": 26,
@@ -412,7 +412,7 @@
         "9": -18.7,
         "10": -23.3,
         "11": -25.7,
-        "12": -24.6
+        "12": -25.1
       },
       "byYearMonth": {
         "2016-08": 20417,
@@ -539,7 +539,7 @@
         "2026-09": 18850,
         "2026-10": 20040,
         "2026-11": 21975,
-        "2026-12": 24375
+        "2026-12": 24219
       }
     },
     "Beras": {
@@ -547,9 +547,9 @@
         "UD Hasil Tani Kabupaten Probolinggo",
         "PS Bendul Mrisi Kota Surabaya"
       ],
-      "dataDays": 3777,
-      "observedDays": 3659,
-      "imputedDays": 473,
+      "dataDays": 3784,
+      "observedDays": 3664,
+      "imputedDays": 480,
       "averageByMonth": {
         "1": 10640,
         "2": 10837,
@@ -561,8 +561,8 @@
         "8": 10694,
         "9": 10741,
         "10": 10865,
-        "11": 10861,
-        "12": 10951
+        "11": 10862,
+        "12": 10955
       },
       "medianByMonth": {
         "1": 9931,
@@ -603,8 +603,8 @@
         "8": 10694,
         "9": 10741,
         "10": 10865,
-        "11": 10861,
-        "12": 10951
+        "11": 10862,
+        "12": 10955
       },
       "perubahan": {
         "1": 1.5,
@@ -703,7 +703,7 @@
           "rising": 7,
           "falling": 4,
           "risingRate": 63.6,
-          "medianChange": 0.3
+          "medianChange": 0.5
         }
       },
       "bulanNaik": [],
@@ -741,7 +741,7 @@
       "recent": {
         "from": "2026-01",
         "to": "2026-12",
-        "change": 6.3
+        "change": 6.7
       },
       "yoy": {
         "1": 11.5,
@@ -754,8 +754,8 @@
         "8": -0.7,
         "9": 0.1,
         "10": 0.8,
-        "11": 2,
-        "12": 2.4
+        "11": 2.1,
+        "12": 2.7
       },
       "byYearMonth": {
         "2016-08": 9444,
@@ -881,8 +881,8 @@
         "2026-08": 13958,
         "2026-09": 14073,
         "2026-10": 14193,
-        "2026-11": 14263,
-        "2026-12": 14300
+        "2026-11": 14267,
+        "2026-12": 14350
       }
     },
     "Cabe Rawit": {
@@ -890,9 +890,9 @@
         "Pasar Tanjung Kabupaten Jember",
         "Pasar Tulung Rejo Kabupaten Kediri"
       ],
-      "dataDays": 3777,
-      "observedDays": 3740,
-      "imputedDays": 378,
+      "dataDays": 3784,
+      "observedDays": 3745,
+      "imputedDays": 385,
       "averageByMonth": {
         "1": 43272,
         "2": 50503,
@@ -905,7 +905,7 @@
         "9": 24769,
         "10": 25042,
         "11": 28056,
-        "12": 41170
+        "12": 41545
       },
       "medianByMonth": {
         "1": 37492,
@@ -947,7 +947,7 @@
         "9": 24769,
         "10": 25042,
         "11": 28056,
-        "12": 41170
+        "12": 41545
       },
       "perubahan": {
         "1": 5.8,
@@ -1132,7 +1132,7 @@
       "recent": {
         "from": "2026-01",
         "to": "2026-12",
-        "change": 62.9
+        "change": 74.8
       },
       "yoy": {
         "1": -42.5,
@@ -1146,7 +1146,7 @@
         "9": 143.4,
         "10": 153.2,
         "11": 83.1,
-        "12": 7.2
+        "12": 15.1
       },
       "byYearMonth": {
         "2016-08": 33840,
@@ -1273,7 +1273,7 @@
         "2026-09": 58733,
         "2026-10": 51410,
         "2026-11": 51345,
-        "2026-12": 56000
+        "2026-12": 60125
       }
     },
     "Cabe Besar": {
@@ -1281,9 +1281,9 @@
         "Pasar Pare Kabupaten Kediri",
         "Kec. Gending Kabupaten Probolinggo"
       ],
-      "dataDays": 3777,
-      "observedDays": 3742,
-      "imputedDays": 52,
+      "dataDays": 3784,
+      "observedDays": 3747,
+      "imputedDays": 54,
       "averageByMonth": {
         "1": 26917,
         "2": 28197,
@@ -1296,7 +1296,7 @@
         "9": 17604,
         "10": 21931,
         "11": 24367,
-        "12": 25545
+        "12": 25787
       },
       "medianByMonth": {
         "1": 22485,
@@ -1310,7 +1310,7 @@
         "9": 15567,
         "10": 21468,
         "11": 22117,
-        "12": 22863
+        "12": 23400
       },
       "samplesByMonth": {
         "1": 10,
@@ -1338,10 +1338,10 @@
         "9": 17604,
         "10": 21931,
         "11": 24367,
-        "12": 25545
+        "12": 25787
       },
       "perubahan": {
-        "1": -1.7,
+        "1": -3.9,
         "2": 3,
         "3": 13.4,
         "4": -7.8,
@@ -1352,7 +1352,7 @@
         "9": -25,
         "10": 37.9,
         "11": 3,
-        "12": 3.4
+        "12": 5.8
       },
       "consistency": {
         "1": {
@@ -1437,7 +1437,7 @@
           "rising": 9,
           "falling": 2,
           "risingRate": 81.8,
-          "medianChange": 8.7
+          "medianChange": 11.9
         }
       },
       "bulanNaik": [
@@ -1450,12 +1450,12 @@
           "pct": 13.4
         },
         {
-          "bulan": 8,
-          "pct": 5.2
+          "bulan": 12,
+          "pct": 5.8
         },
         {
-          "bulan": 12,
-          "pct": 3.4
+          "bulan": 8,
+          "pct": 5.2
         },
         {
           "bulan": 2,
@@ -1482,6 +1482,10 @@
         {
           "bulan": 7,
           "pct": -7.3
+        },
+        {
+          "bulan": 1,
+          "pct": -3.9
         }
       ],
       "terendah": {
@@ -1515,7 +1519,7 @@
       "recent": {
         "from": "2026-01",
         "to": "2026-12",
-        "change": 72
+        "change": 92.5
       },
       "yoy": {
         "1": -68.9,
@@ -1529,7 +1533,7 @@
         "9": -36.9,
         "10": -19.2,
         "11": -45.8,
-        "12": -4.6
+        "12": 6.8
       },
       "byYearMonth": {
         "2016-08": 21092,
@@ -1656,7 +1660,7 @@
         "2026-09": 15567,
         "2026-10": 27065,
         "2026-11": 22117,
-        "2026-12": 22333
+        "2026-12": 25000
       }
     },
     "Telur": {
@@ -1664,9 +1668,9 @@
         "UD. Telur Intan Kabupaten Blitar",
         "Peternak Kec. Srengat Kabupaten Kediri"
       ],
-      "dataDays": 3777,
-      "observedDays": 3693,
-      "imputedDays": 415,
+      "dataDays": 3784,
+      "observedDays": 3714,
+      "imputedDays": 421,
       "averageByMonth": {
         "1": 19930,
         "2": 20516,
@@ -1678,8 +1682,8 @@
         "8": 19977,
         "9": 18715,
         "10": 18758,
-        "11": 20080,
-        "12": 22221
+        "11": 20196,
+        "12": 22285
       },
       "medianByMonth": {
         "1": 18591,
@@ -1692,8 +1696,8 @@
         "8": 19495,
         "9": 16647,
         "10": 17971,
-        "11": 18897,
-        "12": 21760
+        "11": 19272,
+        "12": 22242
       },
       "samplesByMonth": {
         "1": 10,
@@ -1707,7 +1711,7 @@
         "9": 11,
         "10": 11,
         "11": 11,
-        "12": 10
+        "12": 11
       },
       "rataRata": {
         "1": 19930,
@@ -1720,11 +1724,11 @@
         "8": 19977,
         "9": 18715,
         "10": 18758,
-        "11": 20080,
-        "12": 22221
+        "11": 20196,
+        "12": 22285
       },
       "perubahan": {
-        "1": -14.6,
+        "1": -16.4,
         "2": 9.4,
         "3": -0.5,
         "4": -1.7,
@@ -1734,8 +1738,8 @@
         "8": -6.7,
         "9": -14.6,
         "10": 8,
-        "11": 5.2,
-        "12": 15.2
+        "11": 7.2,
+        "12": 15.4
       },
       "consistency": {
         "1": {
@@ -1816,17 +1820,17 @@
           "medianChange": 9.9
         },
         "12": {
-          "samples": 10,
-          "rising": 9,
+          "samples": 11,
+          "rising": 10,
           "falling": 1,
-          "risingRate": 90,
-          "medianChange": 11.9
+          "risingRate": 90.9,
+          "medianChange": 12.7
         }
       },
       "bulanNaik": [
         {
           "bulan": 12,
-          "pct": 15.2
+          "pct": 15.4
         },
         {
           "bulan": 2,
@@ -1838,7 +1842,7 @@
         },
         {
           "bulan": 11,
-          "pct": 5.2
+          "pct": 7.2
         },
         {
           "bulan": 5,
@@ -1852,7 +1856,7 @@
       "bulanTurun": [
         {
           "bulan": 1,
-          "pct": -14.6
+          "pct": -16.4
         },
         {
           "bulan": 9,
@@ -1869,32 +1873,32 @@
       },
       "tertinggi": {
         "bulan": 12,
-        "harga": 21760
+        "harga": 22242
       },
       "recommendation": {
         "sellMonth": 12,
         "lowMonth": 9,
         "momentumUp": {
           "bulan": 12,
-          "pct": 15.2
+          "pct": 15.4
         },
         "momentumDown": {
           "bulan": 1,
-          "pct": -14.6
+          "pct": -16.4
         },
-        "coverage": 90.9,
+        "coverage": 100,
         "consistency": {
-          "samples": 10,
-          "rising": 9,
+          "samples": 11,
+          "rising": 10,
           "falling": 1,
-          "risingRate": 90,
-          "medianChange": 11.9
+          "risingRate": 90.9,
+          "medianChange": 12.7
         }
       },
       "recent": {
-        "from": "2025-12",
-        "to": "2026-11",
-        "change": -30.9
+        "from": "2026-01",
+        "to": "2026-12",
+        "change": -5.1
       },
       "yoy": {
         "1": 5.9,
@@ -1907,7 +1911,8 @@
         "8": -13.1,
         "9": -8.3,
         "10": -21.1,
-        "11": -28.4
+        "11": -23.3,
+        "12": -12
       },
       "byYearMonth": {
         "2016-08": 16255,
@@ -2033,7 +2038,8 @@
         "2026-08": 20108,
         "2026-09": 21806,
         "2026-10": 20322,
-        "2026-11": 18000
+        "2026-11": 19272,
+        "2026-12": 22933
       }
     },
     "Ayam Potong": {
@@ -2041,9 +2047,9 @@
         "Peternak Desa Kambingan Kabupaten Blitar",
         "Pasar Gringging Kabupaten Kediri"
       ],
-      "dataDays": 3777,
-      "observedDays": 3725,
-      "imputedDays": 384,
+      "dataDays": 3784,
+      "observedDays": 3729,
+      "imputedDays": 391,
       "averageByMonth": {
         "1": 19386,
         "2": 18844,
@@ -2056,7 +2062,7 @@
         "9": 18555,
         "10": 18507,
         "11": 19221,
-        "12": 19838
+        "12": 19916
       },
       "medianByMonth": {
         "1": 19433,
@@ -2098,7 +2104,7 @@
         "9": 18555,
         "10": 18507,
         "11": 19221,
-        "12": 19838
+        "12": 19916
       },
       "perubahan": {
         "1": -1.2,
@@ -2194,9 +2200,9 @@
         },
         "12": {
           "samples": 11,
-          "rising": 7,
-          "falling": 4,
-          "risingRate": 63.6,
+          "rising": 8,
+          "falling": 3,
+          "risingRate": 72.7,
           "medianChange": 5.2
         }
       },
@@ -2263,7 +2269,7 @@
       "recent": {
         "from": "2026-01",
         "to": "2026-12",
-        "change": -10.6
+        "change": -7
       },
       "yoy": {
         "1": 15,
@@ -2277,7 +2283,7 @@
         "9": 3.9,
         "10": -7.7,
         "11": -5.9,
-        "12": -12.9
+        "12": -9.3
       },
       "byYearMonth": {
         "2016-08": 16473,
@@ -2404,7 +2410,7 @@
         "2026-09": 23693,
         "2026-10": 20679,
         "2026-11": 21152,
-        "2026-12": 21000
+        "2026-12": 21857
       }
     },
     "Daging Sapi": {
@@ -2413,9 +2419,9 @@
         "UD RPH Kota Malang",
         "RPH Krian Kabupaten Sidoarjo"
       ],
-      "dataDays": 3777,
-      "observedDays": 3654,
-      "imputedDays": 467,
+      "dataDays": 3784,
+      "observedDays": 3659,
+      "imputedDays": 474,
       "averageByMonth": {
         "1": 89745,
         "2": 91902,
@@ -2764,9 +2770,9 @@
         "Distributor Kabupaten Malang",
         "Kawasan Bromo Kabupaten Probolinggo"
       ],
-      "dataDays": 3777,
+      "dataDays": 3784,
       "observedDays": 2301,
-      "imputedDays": 1484,
+      "imputedDays": 1491,
       "averageByMonth": {
         "1": 9999,
         "2": 8753,
