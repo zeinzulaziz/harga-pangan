@@ -142,3 +142,7 @@ Scrape dijalankan otomatis setiap Senin 10:00 WIB via launchd (`com.zeinzulaziz.
 - Harga disimpan sebagai rupiah per kg (integer).
 - Script Node gaya CommonJS, diawali `#!/usr/bin/env node`, output console
   berbahasa Indonesia dengan emoji status.
+
+## Status & TODO (2026-12-27)
+- Aktif, repo `github.com/zeinzulaziz/harga-pangan`. Redesign visual terang (dokumen editorial) selesai dan di-push ke `master` (`14bea82`, 2026-10-24); data dan logika scraping tidak berubah.
+- Tidak ada tugas terbuka.
